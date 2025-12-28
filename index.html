@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SimpleFlow Signup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="welcome-section">
+      <img src="images/img1.jpg" alt="Background Image" class="welcome-image" />
+      <div class="welcome-text">
+        <div class="welcome-top">
+          <h1>Welcome to SimpleFlow</h1>
+          <p>Your Gateway to Effortless Management.</p>
+        </div>
+        <div class="welcome-bottom">
+          <h2>Seamless Collaboration</h2>
+          <p>Effortlessly work together with your<br>team in real-time.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="form-section">
+      <div class="form-header">
+        <h1 class="logo">SimpleFlow</h1>
+        <div class="tabs">
+          <div class="tab active">Sign Up</div>
+          <div class="tab">Sign In</div>
+        </div>
+      </div>
+
+      <form id="signup-form" novalidate>
+
+        
+        <div class="form-group username-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Pick a Username" />
+        </div>
+
+       
+        <div class="form-group fullname-group">
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" placeholder="Enter Your Full Name" />
+        </div>
+
+        
+        <div class="form-group email-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter Your Email Address"
+          />
+        </div>
+
+        
+        <div class="form-group password-group">
+          <div class="password-header">
+            <label for="password">Password</label>
+            <span class="forgot-password">Forgot Password?</span>
+          </div>
+          <input type="password" id="password" placeholder="Enter Password" />
+          <div class="password-validation">
+            <div class="check-item">
+              <span class="check"></span>
+              <span>Password Strength: Weak</span>
+            </div>
+            <div class="check-item">
+              <span class="check"></span>
+              <span>Cannot contain your name or email address</span>
+            </div>
+            <div class="check-item">
+              <span class="check"></span>
+              <span>At least 8 characters</span>
+            </div>
+            <div class="check-item">
+              <span class="check"></span>
+              <span>Contains a number or symbol</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <button type="submit" id="create-account-btn">Create Account</button>
+
+      </form>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

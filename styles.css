@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Figtree', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;   
+  gap: 96px;           
+  padding: 32px;
+  min-height: 100vh; 
+}
+
+
+.welcome-section {
+  width: 676px;
+  height: 960px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: rgba(227,227,227,1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.welcome-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.welcome-text {
+  position: relative;
+  padding: 75px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  color: #fff;
+}
+
+.welcome-top h1 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 119%;
+  text-align: center;
+}
+
+.welcome-top p {
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 100%;
+  text-align: center;
+}
+
+.welcome-bottom h2 {
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.welcome-bottom p {
+  font-size: 24px;
+  font-weight: 200;
+  text-align: center;
+  line-height: 100%;
+}
+
+
+.form-section {
+  width: 358px;
+  height: 692px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.form-header .logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: rgba(38,32,59,1);
+  margin-bottom: 16px;
+}
+
+.tabs {
+  display: flex;
+  width: 100%;
+  height: 43px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: rgba(236,240,255,1);
+  padding: 4px;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-family: 'Figtree', sans-serif;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  border-radius: 8px;
+  padding: 8px 20px;
+  gap: 10px;
+  color: rgba(156,154,165,1);
+  font-weight: 400;
+  background-color: rgba(236,240,255,1);
+}
+
+.tab.active {
+  background-color: rgba(70,95,241,1);
+  color: rgba(255,255,255,1);
+  font-weight: 500;
+}
+
+
+.form-section form {
+  display: grid;
+  grid-template-rows: repeat(5, auto);
+  grid-template-columns: 1fr;
+  row-gap: 24px;
+  width: 358px;
+  height: 535px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(38,32,59,1);
+}
+
+.form-group input {
+  height: 48px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(70,95,241,0.4);
+  font-size: 14px;
+  background-color: rgba(255,255,255,1);
+  box-shadow: 0 2px 4px rgba(70,95,241,0.1);
+}
+
+
+.form-group input::placeholder {
+  color: rgba(156,154,165,1);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+
+.password-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-password {
+  font-size: 12px;
+  color: rgba(156,154,165,1);
+  text-decoration: underline;
+}
+
+
+.password-validation {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 16px;
+}
+
+.check-item span:nth-child(2) { 
+  line-height: 16px;
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(38,32,50,1);
+}
+
+.check {
+  width: 16px;
+  height: 16px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+
+.check::before {
+  content: '';
+  position: absolute;
+  width: 10.67px;
+  height: 7.33px;
+  top: 4px;
+  left: 2.67px;
+  border: solid rgba(70,95,241,0.25);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+
+#create-account-btn {
+  width: 100%;
+  height: 48px;
+  border-radius: 8px;
+  background-color: rgba(70,95,241,0.7);
+  color: rgba(255,255,255,1);
+  font-size: 16px;
+  font-weight: 700;
+  font-family: 'Figtree', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+}
+
+.check.valid::before {
+  border-color: #27ae60 !important;
+}
